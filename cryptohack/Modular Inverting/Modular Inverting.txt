@@ -1,0 +1,8 @@
+7 ⋅ 8 = 56 ≡ 1 (mod 11)
+11 x 5 = 55 which is 1 less than (7 ⋅ 8 = 56)
+
+3 ⋅ d ≡ 1 mod  13
+13 x 2 = 26 which is 1 less than (3 ⋅ 9 = 27)
+d = 9
+
+ANSWER: 3 ⋅ (9) ≡ 1 mod  13

@@ -1,0 +1,6 @@
+I intuitively got the answer of 1 by looking at the question
+
+"Now take the prime p=65537.
+Calculate 273246787654^65536 mod 65537."
+
+The number 65537 is the exponent of the large number and the modulo is 1 greater than that.
